@@ -1,12 +1,12 @@
-# Super Robot Wars MX Portable - English Patch (v1.03)
+# Super Robot Wars MX Portable - English Patch (v1.04)
 
 This is my English translation patch for **Super Robot Taisen MX Portable** (PSP, ULJS-00041).
 
 > There has been no full playthrough yet, so expect bugs, odd line breaks and lines that still need polish. Please report anything you find (see below).
 
-## What's new in v1.03
+## What's new in v1.04
 
-- The pilot icon no longer covers the "Weapon Name" heading on the Weapon Performance and Select Weapon screens.
+- HP of 10000 or more (like the Nadesico B) now shows in the same font as every other number.
 
 ## Screenshots
 
@@ -39,6 +39,7 @@ This is my English translation patch for **Super Robot Taisen MX Portable** (PSP
 
 The older versions are still in the `playtest` folder.
 
+- **v1.03:** the pilot icon no longer covers the "Weapon Name" heading.
 - **v1.02:** Meio's elite squad in Dragonar is now spelled Practise, not Practies.
 - **v1.01:** Dragonar's flight unit is now called MAFFU (Metal Armor Fixed Flight Unit), not Muff.
 - **v1.0:** fixed the Weapon Details and Select Weapon effect rows, long scene titles, two-speaker lines, and text touching in Learn Skills, Mission Objectives and the unit tabs.
