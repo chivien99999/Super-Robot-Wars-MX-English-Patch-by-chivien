@@ -1,12 +1,12 @@
-# Super Robot Wars MX Portable - English Patch (v1.04)
+# Super Robot Wars MX Portable - English Patch (v1.05)
 
 This is my English translation patch for **Super Robot Taisen MX Portable** (PSP, ULJS-00041).
 
 > There has been no full playthrough yet, so expect bugs, odd line breaks and lines that still need polish. Please report anything you find (see below).
 
-## What's new in v1.04
+## What's new in v1.05
 
-- HP of 10000 or more (like the Nadesico B) now shows in the same font as every other number.
+- Fixed a freeze on a real PSP right after choosing your three favourite series, just before the opening narration. Emulators were not affected.
 
 ## Screenshots
 
@@ -39,6 +39,7 @@ This is my English translation patch for **Super Robot Taisen MX Portable** (PSP
 
 The older versions are still in the `playtest` folder.
 
+- **v1.04:** HP of 10000 or more (like the Nadesico B) now shows in the same font as every other number.
 - **v1.03:** the pilot icon no longer covers the "Weapon Name" heading.
 - **v1.02:** Meio's elite squad in Dragonar is now spelled Practise, not Practies.
 - **v1.01:** Dragonar's flight unit is now called MAFFU (Metal Armor Fixed Flight Unit), not Muff.
@@ -56,7 +57,7 @@ The older versions are still in the `playtest` folder.
 
 - Nobody has played the game start to finish on this patch yet. Keep several save files.
 - The patch only works on the original, unmodified Japanese ISO.
-- Tested on PPSSPP. It has not been tested on real PSP hardware yet. On a real PSP you need custom firmware to run any ISO.
+- Tested mostly on PPSSPP, with only a little testing on real PSP hardware so far. On a real PSP you need custom firmware to run any ISO.
 - Save states from other versions of the game may not carry over cleanly. Use in-game saves.
 - This repository holds patch files only. It does not contain the game. You need your own copy.
 
