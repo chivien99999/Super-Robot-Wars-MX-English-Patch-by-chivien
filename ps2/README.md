@@ -1,4 +1,4 @@
-# Super Robot Wars MX (PS2) - English Patch (v1.0)
+# Super Robot Wars MX (PS2) - English Patch (v1.01)
 
 This is my English translation patch for **Super Robot Taisen MX** (PS2, SLPS-25345).
 
@@ -10,10 +10,24 @@ Looking for the PSP version (**Super Robot Taisen MX Portable**)? See the [main 
 
 The patch comes in two parts because it is too big for one file. Download both from this folder:
 
-- [SRW_MX_PS2_English_Patch_v1.0_part1.zip](SRW_MX_PS2_English_Patch_v1.0_part1.zip)
-- [SRW_MX_PS2_English_Patch_v1.0_part2.zip](SRW_MX_PS2_English_Patch_v1.0_part2.zip)
+- [SRW_MX_PS2_English_Patch_v1.01_part1.zip](SRW_MX_PS2_English_Patch_v1.01_part1.zip)
+- [SRW_MX_PS2_English_Patch_v1.01_part2.zip](SRW_MX_PS2_English_Patch_v1.01_part2.zip)
 
 Unzip both into the same folder. The README inside explains how to patch.
+
+## What's new in v1.01
+
+- Weapon Performance and the weapon list: Previous and Next no longer overlap, Details no longer sits under the button, and Terrain has its own row.
+- Encyclopedia: the entries for Aqua, Hugo and Albero no longer run off the screen.
+- Search Spirits, Weapon Upgrade and Learn Skills: the highlight now fits the word.
+- Learn Skills: a skill's cost no longer runs into its name.
+- Chapter title cards: every card now uses the same letter size.
+
+## Earlier versions
+
+The older version is still in this folder.
+
+- **v1.0:** first release of the PS2 patch.
 
 ## Warnings
 
