@@ -17,7 +17,11 @@ Unzip both into the same folder. The README inside explains how to patch.
 
 ## What's new in v1.01
 
-- Weapon Performance and the weapon list: Previous and Next no longer overlap, Details no longer sits under the button, and Terrain has its own row.
+> **Updated on 23 December 2026.** If you downloaded v1.01 before that, please download both parts again. The new download makes an English ISO with MD5 53b525a6733437c4ea32de662ea7f2d6, and patch.bat checks it for you.
+
+- Help: tap SELECT and the menu dims, and a box in the middle of the screen explains the word you are on. Move from word to word with the D-pad, and press SELECT again to close it. Hold SELECT to turn the bottom help line on or off.
+- Help texts that were mixed up in the original game are now the right way round (Water and Space on the sortie list, Weapon Name and Power on the support list).
+- Weapon list and Weapon Performance: the window is taller, so rows no longer crowd or overlap when combination attacks are listed. Previous and Next no longer overlap, Details no longer sits under the button, and Terrain has its own row.
 - Encyclopedia: the entries for Aqua, Hugo and Albero no longer run off the screen.
 - Search Spirits, Weapon Upgrade and Learn Skills: the highlight now fits the word.
 - Learn Skills: a skill's cost no longer runs into its name.
