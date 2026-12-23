@@ -2,6 +2,8 @@
 
 This is my English translation patch for **Super Robot Taisen MX Portable** (PSP, ULJS-00041).
 
+Looking for the PS2 version (**Super Robot Taisen MX**)? See [ps2/README.md](ps2/README.md).
+
 > There has been no full playthrough yet, so expect bugs, odd line breaks and lines that still need polish. Please report anything you find (see below).
 
 ## What's new in v1.05
