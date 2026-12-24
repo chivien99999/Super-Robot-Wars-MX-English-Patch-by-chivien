@@ -17,8 +17,11 @@ Unzip both into the same folder. The README inside explains how to patch.
 
 ## What's new in v1.01
 
-> **Updated again on 23 December 2026 (late evening).** If you downloaded v1.01 before this, please download both parts again. The new download makes an English ISO with MD5 fcfa80ab9c1e35e469844cab8dbbaa0c, and patch.bat checks it for you.
+> **Updated again on 24 December 2026.** If you downloaded v1.01 before this, please download both parts again. The new download makes an English ISO with MD5 b2c37c64cb64533fe679ff501a0a1627, and patch.bat checks it for you.
 
+- Map supporters: the supporter boxes now line up on a diagonal and widen to fit the longest name, so names like "Federation Soldier" no longer run into the numbers.
+- Supporter ammo now shows the real numbers instead of ??/?? (this was wrong in the original game too).
+- The words in the Assist menu are now centered.
 - Letters no longer get cut off at the edge of a box.
 - Battle preview: "Cannot Counter" now fits in its box.
 - Level Up, battle rewards, map messages, the enemy panel and Spirit costs now use normal-size text.
