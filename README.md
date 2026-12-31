@@ -1,4 +1,4 @@
-# Super Robot Wars MX Portable - English Patch (v1.06)
+# Super Robot Wars MX Portable - English Patch (v1.07)
 
 This is my English translation patch for **Super Robot Taisen MX Portable** (PSP, ULJS-00041).
 
@@ -6,10 +6,9 @@ Looking for the PS2 version (**Super Robot Taisen MX**)? See [ps2/README.md](ps2
 
 > There has been no full playthrough yet, so expect bugs, odd line breaks and lines that still need polish. Please report anything you find (see below).
 
-## What's new in v1.06
+## What's new in v1.07
 
-- The Chapter 2 title card now reads "The Immortal Machine, Getter Robo", the same as the stage title.
-- Long names in the Character Encyclopedia list no longer run into the next column (like "Earth Attack Commander Blacky").
+- The four lines of the Option menu (Robot Compendium, Character Encyclopedia, Sound Select, Demo Select) are now centred, like the Japanese menu.
 
 ## Screenshots
 
@@ -42,6 +41,7 @@ Looking for the PS2 version (**Super Robot Taisen MX**)? See [ps2/README.md](ps2
 
 The older versions are still in the `playtest` folder.
 
+- **v1.06:** the Chapter 2 title card now reads "The Immortal Machine, Getter Robo", the same as the stage title, and long names in the Character Encyclopedia list no longer run into the next column (like "Earth Attack Commander Blacky").
 - **v1.05:** fixed a freeze on a real PSP right after choosing your three favourite series, just before the opening narration.
 - **v1.04:** HP of 10000 or more (like the Nadesico B) now shows in the same font as every other number.
 - **v1.03:** the pilot icon no longer covers the "Weapon Name" heading.
