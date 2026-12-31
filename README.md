@@ -8,7 +8,9 @@ Looking for the PS2 version (**Super Robot Taisen MX**)? See [ps2/README.md](ps2
 
 ## What's new in v1.07
 
-- The four lines of the Option menu (Robot Compendium, Character Encyclopedia, Sound Select, Demo Select) are now centred, like the Japanese menu.
+- The four lines of the Option menu (Robot Compendium, Character Encyclopedia, Sound Select, Demo Select) are now centred on the screen.
+
+Updated on 31 December 2026: the Option menu lines moved a few pixels right, to the true centre of the screen. If you downloaded v1.07 earlier today, please download it again.
 
 ## Screenshots
 
