@@ -1,4 +1,4 @@
-# Super Robot Wars MX (PS2) - English Patch (v1.01)
+# Super Robot Wars MX (PS2) - English Patch (v1.02)
 
 This is my English translation patch for **Super Robot Taisen MX** (PS2, SLPS-25345).
 
@@ -10,14 +10,28 @@ Looking for the PSP version (**Super Robot Taisen MX Portable**)? See the [main 
 
 The patch comes in two parts because it is too big for one file. Download both from this folder:
 
-- [SRW_MX_PS2_English_Patch_v1.01_part1.zip](SRW_MX_PS2_English_Patch_v1.01_part1.zip)
-- [SRW_MX_PS2_English_Patch_v1.01_part2.zip](SRW_MX_PS2_English_Patch_v1.01_part2.zip)
+- [SRW_MX_PS2_English_Patch_v1.02_part1.zip](SRW_MX_PS2_English_Patch_v1.02_part1.zip)
+- [SRW_MX_PS2_English_Patch_v1.02_part2.zip](SRW_MX_PS2_English_Patch_v1.02_part2.zip)
 
 Unzip both into the same folder. The README inside explains how to patch.
 
-## What's new in v1.01
+## What's new in v1.02
 
-> **Updated again on 24 December 2026.** If you downloaded v1.01 before this, please download both parts again. The new download makes an English ISO with MD5 b2c37c64cb64533fe679ff501a0a1627, and patch.bat checks it for you.
+- Numbers no longer jump to the left edge of the screen. This fixes Lv and Morale before a battle, the values and the counter on the unit lists, and the spirit costs and SP. This was a bug in v1.01.
+- Change Unit Name: the robot picture moved up, so it no longer covers the text.
+- Unit and pilot lists: the column headings no longer run into each other or lose their first letter (like "Parts").
+- Unit lists: the faint second set of upgrade marks is gone.
+- Series column: long titles now slide inside their column, so they no longer cover the unit names.
+- The Series column is back on Pilot Status, Pilot Training and the two pilot search results, where it was missing in v1.01.
+- Select Support Units: the weapon icon, weapon name and numbers are evenly spaced and no longer crowd each other.
+
+## Earlier versions
+
+The older versions are still in this folder.
+
+### v1.01
+
+> **Last updated on 24 December 2026.** That download makes an English ISO with MD5 b2c37c64cb64533fe679ff501a0a1627, and patch.bat checks it for you.
 
 - Map supporters: the supporter boxes now line up on a diagonal and widen to fit the longest name, so names like "Federation Soldier" no longer run into the numbers.
 - Supporter ammo now shows the real numbers instead of ??/?? (this was wrong in the original game too).
@@ -35,11 +49,9 @@ Unzip both into the same folder. The README inside explains how to patch.
 - Learn Skills: a skill's cost no longer runs into its name.
 - Chapter title cards: every card now uses the same letter size.
 
-## Earlier versions
+### v1.0
 
-The older version is still in this folder.
-
-- **v1.0:** first release of the PS2 patch.
+- First release of the PS2 patch.
 
 ## Warnings
 
